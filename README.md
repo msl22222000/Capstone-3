@@ -1,4 +1,3 @@
-# Capstone_3
 # Capstone 3: EmporiUm Northeast Region Sales Analysis
 
 A Power BI report on four years of sales (January 2022 to December 2025) for EmporiUm's Northeast region: Maryland, Massachusetts, New Jersey and Maine.
