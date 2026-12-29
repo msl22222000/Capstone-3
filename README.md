@@ -1,6 +1,6 @@
 # Capstone 3: EmporiUm Northeast Region Sales Analysis
 
-A Power BI report on four years of sales (January 2022 to December 2025) for EmporiUm's Northeast region: Maryland, Massachusetts, New Jersey and Maine.
+A Power BI report on four years of in-store sales (January 2022 to December 2025) for EmporiUm's Northeast region: Maryland, Massachusetts, New Jersey and Maine.
 
 **Author:** Mohammed Sohaib Lalmi
 
@@ -17,43 +17,46 @@ A Power BI report on four years of sales (January 2022 to December 2025) for Emp
 
 ## The Data
 
-- **Store Sales:** 335,129 in-store sales
+- **Store Sales:** 335,129 in-store sales for the whole company (182,914 in the Northeast)
 - **Products:** 669 products with their categories
-- **Store Locations:** 111 stores and their states
+- **Store Locations:** 111 stores and their states (49 in the Northeast)
 - **Management Team:** which states belong to each region
 - **Book list:** 90 book titles and their authors
 
+Online sales are not included, because the company assigns them to the West region.
+
 ## Approach
 
-1. **Cleaned the data**
-   - Used the category from the Products table, because 53,282 store sales had an error instead of a category
+1. **Cleaned the data in Power Query**
    - Changed short state names (CT, ME, NY, MA) to full names
-   - Joined the year, month and day columns in Online Sales into one date
-   - Matched the book authors to the Products table
+   - Removed the Category column from Store Sales, because 53,282 rows had an error, and used the category from Products
+   - Kept only the state and region columns from Management Team
+   - Added the book authors from the text file to Products
 2. **Built the data model**
-   - Combined store and online sales into one Sales table
-   - Connected Sales to Products, Calendar, State Region and Store Locations (star schema)
+   - Connected Store Sales to Products and Store Locations
+   - Connected Store Locations to State Region
+   - Created a Total Sales measure with DAX
+   - Filtered the report to the Northeast region
 3. **Created the report**
-   - **Sales Overview page:** sales by month, by category and by state
+   - **Sales Overview page:** sales by month, by category and by state, with a State filter
    - **Top Books page:** top 10 books with authors, and sales by author
-   - A Channel filter switches between in-store and online sales
-
-**Note:** Online orders shipped to Northeast states are included. The company assigns online sales to the West region, so use the Channel filter to see in-store sales only.
 
 ## Key Findings
 
-- The region sold **$33.0M** in four years: $24.2M in stores and $8.8M online.
-- Sales grew **71%** in 2025, from $7.5M to $12.8M. Online sales almost tripled.
-- **Technology & Accessories** is 68% of all sales.
-- **Maryland** has the most sales over four years (39%), but **Massachusetts** passed it in 2025.
-- One store, **North Harford** in Maryland, is 26% of the region's sales.
-- The best-selling book is *Harry Potter and the Sorcerer's Stone*.
+- The Northeast stores sold **$24.2M** in four years.
+- Sales grew **38%** in 2025, from $5.9M to $8.1M.
+- The best month was **October 2025**, with about $981K.
+- **Technology & Accessories** is about 70% of all sales.
+- **Maryland** has the most sales (47%), then Massachusetts (24%), New Jersey (21%) and Maine (8%).
+- One store, **North Harford** in Maryland, is about 36% of the region's sales.
+- The best-selling book is *Harry Potter and the Sorcerer's Stone* ($12,493).
 
 ## Recommendations
 
-1. **Stock up on technology before October.** The best month each year since 2023 was between October and December.
+1. **Keep technology in stock.** It brings in most of the region's money.
 2. **Check the North Harford numbers.** If they are correct, learn from what that store does.
-3. **Offer bigger items to stationery buyers.** Stationery has the most sales of any category, but each one is only about $13.
+3. **Offer bigger items to stationery buyers.** Stationery has the most sales of any category, but each one is only about $10.
+4. **Keep the top 10 books easy to find in every store.**
 
 ## Files
 
