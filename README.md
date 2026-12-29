@@ -18,7 +18,6 @@ A Power BI report on four years of sales (January 2022 to December 2025) for Emp
 ## The Data
 
 - **Store Sales:** 335,129 in-store sales
-- **Online Sales:** 127,965 online sales
 - **Products:** 669 products with their categories
 - **Store Locations:** 111 stores and their states
 - **Management Team:** which states belong to each region
@@ -53,9 +52,8 @@ A Power BI report on four years of sales (January 2022 to December 2025) for Emp
 ## Recommendations
 
 1. **Stock up on technology before October.** The best month each year since 2023 was between October and December.
-2. **Copy what works online in Massachusetts.** Online orders there grew more than four times in 2025.
-3. **Check the North Harford numbers.** If they are correct, learn from what that store does.
-4. **Offer bigger items to stationery buyers.** Stationery has the most sales of any category, but each one is only about $13.
+2. **Check the North Harford numbers.** If they are correct, learn from what that store does.
+3. **Offer bigger items to stationery buyers.** Stationery has the most sales of any category, but each one is only about $13.
 
 ## Files
 
