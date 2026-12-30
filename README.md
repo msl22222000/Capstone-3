@@ -6,7 +6,7 @@ A Power BI report on four years of in-store sales (January 2022 to December 2025
 
 **Program:** Year Up United Data Analytics Training Academy
 
-**Video:** [Watch my 10-minute project video](PASTE-YOUR-VIDEO-LINK-HERE)
+**Video:** https://yearuptemp-my.sharepoint.com/:v:/g/personal/mlalmi_my_yearupunited_org/IQCjKuIDeQ9BToR8deypXRBbAVbH3r1FChjU4v6myf9dZDI?e=HO0viB
 
 ## Tools
 
