@@ -23,7 +23,6 @@ A Power BI report on four years of in-store sales (January 2022 to December 2025
 - **Management Team:** which states belong to each region
 - **Book list:** 90 book titles and their authors
 
-Online sales are not included, because the company assigns them to the West region.
 
 ## Approach
 
